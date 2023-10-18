@@ -5,6 +5,9 @@
 ### Testing
 The ai-raft is ready for basic systems testing. Float testing on location and basic control testing. 21-OCT-2023 - Weather permitting.
 
+## Where are we going?
+Once we pass the testing phase we are going to start AUTO mode testing. Will create a simple (and small) waypoint mission plan to run. Fingers crossed.
+The grand test will be a long mission lasting more than 4 hours. Then I have some cool plans. More on that later.. 
 
 ## Back to the Beginning: 
 
