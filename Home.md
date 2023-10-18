@@ -18,19 +18,7 @@ The pontoon build was pretty easy. Cut the PVC pipe to size with a Japanese wood
 ### Vectored Thrust ###
 
 
-
-
-
-
-   
-
-  
-
-
-
- 
-
-
+## Current Status ##
 
 1. Initial Testing
 The ai-raft is ready for basic systems 
