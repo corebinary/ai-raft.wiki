@@ -1,6 +1,6 @@
 # ROAD MAP
 
-## Where we are at now? 
+## Where are we now? 
 
 1. Initial Testing
 The ai-raft is ready for basic systems 
