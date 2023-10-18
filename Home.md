@@ -2,11 +2,11 @@
 
 ## Where are we now? 
 
-1. Initial Testing
-The ai-raft is ready for basic systems 
+### 1. Initial Testing
+The ai-raft is ready for basic systems testing
+
 
 ## Back to the Beginning: 
-
 
 ..but first. What is this all about?
 
