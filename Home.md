@@ -12,7 +12,7 @@ The grand test will be a long mission lasting more than 4 hours. Then I have som
 
 ..but first. What is this all about?
 
-A way to explore autonomous vehicles and some basic AI stuff using the PixHawk flight controller and Nvidia Jetson Nano. For the AI aspect of this project I would be happy if the ai-raft could recognize basic objects like boats and people and maybe debris? ..and respond according to a set of rules. Or maybe just perform some basic obstacle avoidance. 
+This is a way to explore autonomous vehicles and some basic AI stuff using the PixHawk flight controller and Nvidia Jetson Nano. For the AI aspect of this project I would be happy if the ai-raft could recognize basic objects like boats and people and maybe debris? ..and respond according to a set of rules. Or maybe just perform some basic obstacle avoidance. 
 
 This project started about 2 years ago with some Fusion 360 design work. I was looking at other designs online that used propellers and water jets but they were all snagged but the same problem. Weeds and water debris. I was always fascinated by the Air Boats in the Florida everglades. They could zip through grassy areas and never get caught in the weeds. So that's why I decided on air propellers with vectored thrust. 
 
