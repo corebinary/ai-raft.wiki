@@ -23,7 +23,7 @@ I needed to fasten the platform to the pontoons securely so came up with a basic
 
 The pontoon build was pretty easy. Cut the PVC pipe to size with a Japanese wood saw then used PVC cement to connect the 45 degree bend and the two end caps. Originally this build had 3 pontoons but had stability issues during the bathtub test. This was a discouraging find and was probably the main reason the project was sidelined until recently. We'll revisit that a little later :)
 
-The next major systems are the vectored thrust and control systems. I'd like to get into some detail on those topics so will give them their own pages.
+The next major systems are the vectored thrust and control systems. Will go into more detail about the raft construction, vectored thrust and other topics on their own wiki pages.
 
 
 
