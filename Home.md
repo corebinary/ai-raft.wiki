@@ -2,7 +2,6 @@
 
 ## Where are we now? 
 
-#### Testing Phase
 The ai-raft is ready for basic systems testing. Float testing on location and basic control testing. 21-OCT-2023 - Weather permitting.
 
 ## Where are we going?
