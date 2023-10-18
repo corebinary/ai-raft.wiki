@@ -2,8 +2,8 @@
 
 ## Where are we now? 
 
-### 1. Initial Testing
-The ai-raft is ready for basic systems testing
+### Testing
+The ai-raft is ready for basic systems testing. Float testing on location and basic control testing. 21-OCT-2023 - Weather permitting.
 
 
 ## Back to the Beginning: 
