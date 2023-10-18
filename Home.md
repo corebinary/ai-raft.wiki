@@ -1,4 +1,4 @@
-# [ROAD MAP]
+# ROAD MAP
 
 ..but first. What is this all about?
 
