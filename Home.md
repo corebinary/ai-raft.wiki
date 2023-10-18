@@ -11,7 +11,9 @@ This project started about 2 years ago with some Fusion 360 design work. I was l
 ## The Beginning:
 I knew that this raft would be used as a platform for some other ideas I have so I wanted to make sure there was plenty of real estate available. I also didn't want to break the bank on materials for this either. That's part of the reason why I chose 4" PVC pipe to use as pontoons. 
 
-I found a scrap rack tray from a data centre decommission to use as the raft platform. It's made of 1/8" steel and I only need to trim one side with the Dremel to make it fit.
+I found a scrap rack tray from a data centre decommission to use as the raft platform. It's made of 1/8" steel and I only needed to trim one side with the Dremel to make it fit.
+
+I needed to fasten the platform to the pontoons so came up with a basic design. Essentially a solid piece of PLA shaped like a half moon with a flat top to mount the metal platform. I fastened the screws directly through the metal and PVC pipe then I used industrial grade adhesive to seal it all together. 
 
   
 
