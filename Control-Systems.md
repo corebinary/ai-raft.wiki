@@ -12,6 +12,7 @@ Will be primary computer with serial connection to pixHawk. MAVlink Router will 
 Serial Ports (3.3v):
 * ttyTHS1 - J41 Header - Pin out: 6-GND, 8-TX, 10-RX - 57600 8N1 (matches RDL900 baud rate) 
 * ttyTHS2
+* ttyS0 - Back Header - Pin out: 3-RX, 4-TX, 7-GND - LINUX CONSOLE - Not basic UART
 
 ### PWM circuit switch / Redundant Flight Controller
 Future switch design for selective control of Vectored Thrust 2x RC PWMs. The switch would be controlled from the Jetson Nano and could be used for emergency control over Vectored Thrust in case of main Flight Controller failure.
