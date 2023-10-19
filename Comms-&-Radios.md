@@ -4,6 +4,6 @@ I use this awesome gadget to talk to the ai-raft. It uses a serial UART over a 9
 
 This radio gives you a little bit of GPIO control so I built a serial router and wrote a little code ([cerealX](https://github.com/corebinary/cerealX)) to do just that. This gives me remote control over the flight controller computer or control over the Jetson nano. The jetson nano serial port is configured to present a command console. A future feature would include talking to the Jetson Nano over the mavlink network via a Ground Station secondary computer. More on that coming soon..  
 
-The RFD900x-US supposedly will talk over 50Km line of sight. My most ambitious plans to date for the ai-raft are crossing Lake Ontario and navigating the perimeter of the lake. I have a hill selected that should give me a good line-of-sight view of the ai-raft the whole time. The plan is to have an Antenna Tracker built and ready to go by that time. Hopefully that helps too.
+The RFD900x-US supposedly will talk over 50Km line of sight. My most ambitious plans to date for the ai-raft are crossing Lake Ontario and navigating the perimeter of the lake. I have a hill selected that should give me a good line-of-sight view of the ai-raft the whole time. The plan is to have an Antenna Tracker built and ready to go. Hopefully that helps too.
 
   
