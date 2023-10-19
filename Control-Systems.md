@@ -7,6 +7,7 @@ The main control system consists of the PixHawk4. Some of the external periphera
 * 3 ESC motor control
 
 ### Jetson Nano
+Will be primary computer with serial connection to pixHawk. MAVlink Router will be running onboard for talking to remote Mission Planner via RDL900 radio.
 
 ### PWM circuit switch / Redundant Flight Controller
 Future switch design for selective control of Vectored Thrust 2x RC PWMs. The switch would be controlled from the Jetson Nano and could be used for emergency control over Vectored Thrust in case of main Flight Controller failure.
