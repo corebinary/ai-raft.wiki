@@ -1,1 +1,3 @@
-How the raft was built..
+### How it all came together
+
+I think the main part that helped assemble the ai-raft were the pontoon-platform couplers. The half moon shaped part was 3D printed using 100% infill. That means a solid part which hopefully will be strong and last a while.
