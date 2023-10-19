@@ -6,6 +6,10 @@ This radio gives you a little bit of GPIO control so I built a serial router and
 
 The RFD900x-US supposedly will talk over 50Km line of sight. My most ambitious plans to date for the ai-raft are crossing Lake Ontario and navigating the perimeter of the lake. I have a hill selected that should give me a good line-of-sight view of the ai-raft the whole time. The plan is to have an Antenna Tracker built and ready to go. Hopefully that helps too.
 
+Serial Port (3.3v):
+* Pin out: 7-RX, 9-TX, 16-GND
+* Baud Rate: 57600
+
 ### RC Control
 The primary control system uses RC 2.4Ghz to talk to the servos and ESCs via the PixHawk4 Flight Controller. I use the switches to select between modes. There is also a joystick that connects to the remote computer via Mission Planner. This can also control the servos and ESCs.
 
