@@ -1,1 +1,1 @@
-comms and radios
+RFD900x-US model of data radio 
