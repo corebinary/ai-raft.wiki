@@ -7,7 +7,7 @@ This radio gives you a little bit of GPIO control so I built a serial router and
 The RFD900x-US supposedly will talk over 50Km line of sight. My most ambitious plans to date for the ai-raft are crossing Lake Ontario and navigating the perimeter of the lake. I have a hill selected that should give me a good line-of-sight view of the ai-raft the whole time. The plan is to have an Antenna Tracker built and ready to go. Hopefully that helps too.
 
 ### WBC - WiFiBroadcast
-I use [WifiBroadcast](https://github.com/rodizio1/EZ-WifiBroadcast) to transmit and receive a video feed and telemetry from the ai-raft. The system works well and is super easy to use setup and use. 
+I use [WifiBroadcast](https://github.com/rodizio1/EZ-WifiBroadcast) to transmit and receive a video feed and telemetry from the ai-raft. The system works well and is super easy to setup and use. 
 
 ### Cellular & 5G Data
 
