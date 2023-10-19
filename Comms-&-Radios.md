@@ -1,1 +1,5 @@
-RFD900x-US model of data radio 
+RFD900x-US Data Radio..
+
+I use this awesome gadget to talk to the ai-raft. It uses a serial UART over a 900Mhz packet radio. i;m currently operating at 57600 though the radio can accommodate much faster speeds. 57600 seems to be enough for my purposes right now. I think when I reach the edge of performance for this radio the slower serial speed could be advantageous. 
+
+This radio gives you a little bit of GPIO control so I built a serial router and wrote a little code to do just that. This gives me remote control over the flight controller computer or control over the Jetson nano. The jetson nano serial port is configured to present a command console. A future feature would include talking to the Jetson Nano over the mavlink network via a Ground Station secondary computer. More on that coming soon..  
