@@ -23,7 +23,7 @@ I found a scrap metal rack tray from a data centre decommission to use as the ra
 
 I needed to fasten the platform to the pontoons securely so came up with a basic design. Essentially a solid piece of PLA shaped like a half moon facing the pontoon with a flat top to mount the metal platform above. I fastened the screws directly through the metal and PVC pipe then I used industrial grade adhesive to seal it all together. Hopefully water tight.
 
-The pontoon build was pretty easy. Cut the PVC pipe to size with a Japanese wood saw then used PVC cement to connect the 45 degree bend and the two end caps. Originally this build had 3 pontoons but had stability issues during the bathtub test. This was a discouraging find and was probably the main reason the project was sidelined until recently. We'll revisit that a little later :)
+The pontoon build was pretty easy. Cut the PVC pipe to size with a Japanese wood saw then used PVC cement to connect the 45 degree bend and the two end caps. Originally this build had 3 pontoons but had stability issues during the bathtub test. This was a discouraging find and was probably the main reason the project was sidelined until recently. Will revisit that a little later..
 
 The next major systems are the vectored thrust and control systems. Will go into more detail about the raft construction, vectored thrust and other topics on their own wiki pages.
 
