@@ -3,7 +3,7 @@ The main control system consists of the PixHawk4. Some of the external periphera
 * GPS 
 * Telemetry for WifiBroacast 
 * Telemetry to RDL900 Radio
-* 3 Servos for Vectored Thrustors
+* 3 Servos for Vectored Thrusters
 * 3 ESC motor control
 
 ### Jetson Nano
