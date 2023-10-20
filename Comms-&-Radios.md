@@ -18,7 +18,7 @@ Serial Port (3.3v)
 The primary control system uses RC 2.4Ghz to talk to the servos and ESCs via the PixHawk4 Flight Controller. I use the switches to select between modes. There is also a joystick that connects to the remote computer via Mission Planner. This can also control the servos and ESCs.
 
 [Flysky FSi6](https://www.flysky-cn.com/fsi6)  
-[Flysky Receiver 6CH](https://www.flysky-cn.com/ia6-canshu)
+[Flysky Receiver 6CH](https://www.flysky-cn.com/ia6-canshu)  
 [30A RC Brushless Motor Electric Speed Controller](https://www.amazon.ca/RC-Brushless-Electric-Controller-Bullet/dp/B071GRSFBD)
 
 ### WBC - WiFiBroadcast
