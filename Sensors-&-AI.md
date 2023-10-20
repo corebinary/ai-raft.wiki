@@ -3,3 +3,5 @@ I'm working on a design to be 3D printed that will house the sensors. Maybe will
 
 [openCV DNN Module & Deep Learning - A definative guide](https://learnopencv.com/deep-learning-with-opencvs-dnn-module-a-definitive-guide/)
 
+![HC-SR04](https://github.com/corebinary/ai-raft/blob/main/15569-Ultrasonic_Distance_Sensor_-_HC-SR04-01a.jpg)
+
