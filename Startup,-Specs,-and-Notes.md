@@ -13,9 +13,9 @@ sudo stty -F /dev/ttyS0 57600
 [Raspberry PI - UARTS](https://raspberrypi.stackexchange.com/questions/104464/where-are-the-uarts-on-the-raspberry-pi-4)
 
 UART GPIO
-0    14/15
-1    14/15
-2    0/1
-3    4/5
-4    8/9
-5    12/13
+* 0    14/15
+* 1    14/15
+* 2    0/1
+* 3    4/5
+* 4    8/9
+* 5    12/13
