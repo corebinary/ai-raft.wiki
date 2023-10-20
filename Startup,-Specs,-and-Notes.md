@@ -7,3 +7,7 @@ I did this to save my sanity from the endless permissions issues I ran into. Mos
 Changed the baud rate from 57600 to 115200. The Jetson nano /dev/ttySO always defaults to 115200 and I cant find a way to make any changes persistent.
 
 sudo stty -F /dev/ttyS0 57600
+
+### Future
+
+[Raspberry PI - UARTS](https://raspberrypi.stackexchange.com/questions/104464/where-are-the-uarts-on-the-raspberry-pi-4)
