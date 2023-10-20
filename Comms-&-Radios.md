@@ -8,7 +8,7 @@ The RFD900x-US supposedly will talk over 40Km line of sight. My most ambitious p
 
 [RFD900 Data Sheet](https://files.rfdesign.com.au/Files/documents/RFD900%20DataSheet.pdf)
 
-Serial Port (3.3v):
+Serial Port (3.3v)
 * Pin out: 7-RX, 9-TX, 16-GND
 * Baud Rate: 57600
 
