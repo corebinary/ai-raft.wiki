@@ -7,7 +7,7 @@ The main control system consists of the PixHawk4. Some of the external periphera
 * 3 ESC motor control
 
 [RadioLink PixHawk Manual](https://github.com/corebinary/ai-raft/blob/main/PIXHAWK%2BUser%2BManual_20210628.pdf)  
-[ArduPilot Wiki - Documentation](https://ardupilot.org/ardupilot/)
+[ArduPilot Wiki - Documentation](https://ardupilot.org/ardupilot/)  
 [MAVProxy - Code & Docs](https://github.com/ArduPilot/MAVProxy)
 
 ### Jetson Nano
