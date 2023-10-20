@@ -10,6 +10,8 @@ Serial Port (3.3v):
 * Pin out: 7-RX, 9-TX, 16-GND
 * Baud Rate: 57600
 
+[RFD900 Data Sheet](https://files.rfdesign.com.au/Files/documents/RFD900%20DataSheet.pdf)
+
 ### RC Control
 The primary control system uses RC 2.4Ghz to talk to the servos and ESCs via the PixHawk4 Flight Controller. I use the switches to select between modes. There is also a joystick that connects to the remote computer via Mission Planner. This can also control the servos and ESCs.
 
