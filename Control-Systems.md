@@ -8,7 +8,8 @@ The main control system consists of the PixHawk4. Some of the external periphera
 
 [RadioLink PixHawk Manual](https://github.com/corebinary/ai-raft/blob/main/PIXHAWK%2BUser%2BManual_20210628.pdf)  
 [ArduPilot Wiki - Documentation](https://ardupilot.org/ardupilot/)  
-[MAVProxy - Code & Docs](https://github.com/ArduPilot/MAVProxy)
+[MAVProxy - Code & Docs](https://github.com/ArduPilot/MAVProxy)  
+[pyMavlink](https://github.com/ArduPilot/pymavlink)
 
 ### Jetson Nano
 Will be primary computer with serial connection to pixHawk. MAVlink Router will be running onboard for talking to remote Mission Planner via RDL900 radio.
