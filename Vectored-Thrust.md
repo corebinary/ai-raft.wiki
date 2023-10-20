@@ -1,1 +1,1 @@
-Vectored thrust info
+![Vectored Thruster](https://github.com/corebinary/ai-raft/blob/main/vectored-thruster.JPG)
