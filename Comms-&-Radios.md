@@ -6,7 +6,7 @@ This radio gives you a little bit of GPIO control so I built a serial router and
 
 The RFD900x-US supposedly will talk over 40Km line of sight. My most ambitious plans to date for the ai-raft are crossing Lake Ontario and navigating the perimeter of the lake. I have a hill selected that should give me a good line-of-sight view of the ai-raft the whole time. The plan is to have an Antenna Tracker built and ready to go. Hopefully that helps too.
 
-[RFD900 Data Sheet](https://files.rfdesign.com.au/Files/documents/RFD900%20DataSheet.pdf)
+[RFD900 Data Sheet](https://github.com/corebinary/ai-raft/blob/main/RFD900%20DataSheet.pdf)
 
 Serial Port (3.3v)
 * Pin out: 7-RX, 9-TX, 16-GND
