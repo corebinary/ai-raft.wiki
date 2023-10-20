@@ -19,6 +19,7 @@ The primary control system uses RC 2.4Ghz to talk to the servos and ESCs via the
 
 [Flysky FSi6](https://www.flysky-cn.com/fsi6)  
 [Flysky Receiver 6CH](https://www.flysky-cn.com/ia6-canshu)
+[30A RC Brushless Motor Electric Speed Controller](https://www.amazon.ca/RC-Brushless-Electric-Controller-Bullet/dp/B071GRSFBD)
 
 ### WBC - WiFiBroadcast
 I use [WifiBroadcast](https://github.com/rodizio1/EZ-WifiBroadcast) to transmit and receive a video feed and telemetry from the ai-raft. The system works well and is super easy to setup and use. 
