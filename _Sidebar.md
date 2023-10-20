@@ -1,1 +1,0 @@
-![Computer Module](https://github.com/corebinary/ai-raft/blob/main/ai-raft-sidebar.jpg)
