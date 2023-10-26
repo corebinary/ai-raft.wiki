@@ -21,6 +21,6 @@ UART GPIO
 * 4-    8/9
 * 5-    12/13
 
-### VirtualBox Serial Port
+### VirtualBox
 If the windows serial port is COM 3 then the linux port is /dev/ttyS0.
  
