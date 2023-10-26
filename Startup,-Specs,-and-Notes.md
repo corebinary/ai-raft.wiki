@@ -24,3 +24,10 @@ UART GPIO
 ### VirtualBox
 If the windows serial port is COM 3 then the linux port is /dev/ttyS0.
 ![Virtualbox config](https://github.com/corebinary/ai-raft/blob/main/Virtualbox-serial-linux.jpg)
+
+### ROS
+Ubuntu 20.04 
+
+### RPi Networking
+Static IP address config: dhcpcd.conf
+Uncomment static config at bottom of file 
